@@ -147,7 +147,7 @@ Dự án này được phát hành dưới giấy phép [MIT](LICENSE) – sử 
 
 <div align="center">
 
-Made with ❤️ by **[Your Name]** · TP. Hồ Chí Minh, 2026
+Made with ❤️ by **Liêu Thiện Quang** · Đắk Lắk, 2026
 
 ⭐ Nếu thấy hữu ích, đừng quên **Star** repo này nhé!
 
